@@ -7,9 +7,11 @@
 
 - 🌱 I’m currently working on **AI-powered applications and LLM integrations.**
 
+- 📍 All of my projects are available at https://github.com/ZeeshanJaved28?tab=repositories
+
 - 📫 How to reach me **zeeshanjaved28@hotmail.com**
 
--  🌐 Portfolio **Coming Soon...**
+- 🌐 Portfolio **Coming Soon...**
 
 - ⚡ Fun fact **I take technology courses on weekends to keep improving my software skills 💻**
 
