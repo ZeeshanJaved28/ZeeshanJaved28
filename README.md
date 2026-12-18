@@ -33,29 +33,29 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/zeeshanjaved28" target="_blank" rel="noreferrer"><img src="assets/linkedin.svg" alt="LinkedIn" width="48" height="48" /></a>
-<a href="https://www.facebook.com/zeeshanjaved28" target="_blank" rel="noreferrer"><img src="assets/facebook.svg" alt="Facebook" width="48" height="48" /></a>
-<a href="https://www.instagram.com/zeeshanjaved_28/" target="_blank" rel="noreferrer"><img src="assets/instagram.svg" alt="Instagram" width="48" height="48" /></a>
+<a href="https://linkedin.com/in/zeeshanjaved28" target="_blank" rel="noreferrer"><img src="linkedin.svg" alt="LinkedIn" width="48" height="48" /></a>
+<a href="https://www.facebook.com/zeeshanjaved28" target="_blank" rel="noreferrer"><img src="facebook.svg" alt="Facebook" width="48" height="48" /></a>
+<a href="https://www.instagram.com/zeeshanjaved_28/" target="_blank" rel="noreferrer"><img src="instagram.svg" alt="Instagram" width="48" height="48" /></a>
 </p>
 
 <h3 align="left">Languages:</h3>
 <p align="left">
-<img src="assets/html5.svg" alt="HTML5" width="48" height="48" />
-<img src="assets/css3.svg" alt="CSS3" width="48" height="48" />
-<img src="assets/javascript.svg" alt="JavaScript" width="48" height="48" />
-<img src="assets/c.svg" alt="C" width="48" height="48" />
-<img src="assets/java.svg" alt="Java" width="48" height="48" />
-<img src="assets/python.svg" alt="Python" width="48" height="48" />
+<img src="html5.svg" alt="HTML5" width="48" height="48" />
+<img src="css3.svg" alt="CSS3" width="48" height="48" />
+<img src="javascript.svg" alt="JavaScript" width="48" height="48" />
+<img src="c.svg" alt="C" width="48" height="48" />
+<!-- <img src="java.svg" alt="Java" width="48" height="48" /> -->
+<img src="python.svg" alt="Python" width="48" height="48" />
 </p>
 
 <h3 align="left">Tools and Frameworks:</h3>
 <p align="left">
-<img src="assets/bootstrap.svg" alt="Bootstrap" width="48" height="48" />
-<img src="assets/react.svg" alt="React" width="48" height="48" />
-<img src="assets/nodejs.svg" alt="Node.js" width="48" height="48" />
-<img src="assets/mysql.svg" alt="MySQL" width="48" height="48" />
-<img src="assets/git.svg" alt="Git" width="48" height="48" />
-<img src="assets/linux.svg" alt="Linux" width="48" height="48" />
+<img src="bootstrap.svg" alt="Bootstrap" width="48" height="48" />
+<img src="react.svg" alt="React" width="48" height="48" />
+<img src="nodejs.svg" alt="Node.js" width="48" height="48" />
+<img src="mysql.svg" alt="MySQL" width="48" height="48" />
+<img src="git.svg" alt="Git" width="48" height="48" />
+<img src="linux.svg" alt="Linux" width="48" height="48" />
 </p>
 
 <img align="left" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif">
