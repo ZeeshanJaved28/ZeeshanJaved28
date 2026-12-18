@@ -9,6 +9,8 @@
 
 - 📫 How to reach me **zeeshanjaved28@hotmail.com**
 
+-  🌐 Portfolio **Coming Soon...**
+
 - ⚡ Fun fact **I take technology courses on weekends to keep improving my software skills 💻**
 
 <!-- <h3 align="left">Connect with me:</h3>
@@ -40,21 +42,59 @@
 
 <h3 align="left">Languages:</h3>
 <p align="left">
+<img src="python.svg" alt="Python" width="48" height="48" />
+<img src="java.svg" alt="Java" width="48" height="48" />
+<img src="javascript.svg" alt="JavaScript" width="48" height="48" />
+<img src="php.svg" alt="PHP" width="48" height="48" />
+<img src="c.svg" alt="C" width="48" height="48" />
 <img src="html5.svg" alt="HTML5" width="48" height="48" />
 <img src="css3.svg" alt="CSS3" width="48" height="48" />
-<img src="javascript.svg" alt="JavaScript" width="48" height="48" />
-<img src="c.svg" alt="C" width="48" height="48" />
-<!-- <img src="java.svg" alt="Java" width="48" height="48" /> -->
-<img src="python.svg" alt="Python" width="48" height="48" />
 </p>
 
-<h3 align="left">Tools and Frameworks:</h3>
+<h3 align="left">Frontend:</h3>
 <p align="left">
-<img src="bootstrap.svg" alt="Bootstrap" width="48" height="48" />
 <img src="react.svg" alt="React" width="48" height="48" />
+<img src="nextjs.svg" alt="Next.js" width="48" height="48" />
+<img src="framer.svg" alt="Framer" width="48" height="48" />
+</p>
+
+<h3 align="left">Backend:</h3>
+<p align="left">
 <img src="nodejs.svg" alt="Node.js" width="48" height="48" />
+<img src="laravel.svg" alt="Laravel" width="48" height="48" />
+<img src="flask.svg" alt="Flask" width="48" height="48" />
+<img src="fastapi.svg" alt="FastAPI" width="48" height="48" />
+</p>
+
+<h3 align="left">Databases:</h3>
+<p align="left">
+<img src="postgresql.svg" alt="PostgreSQL" width="48" height="48" />
 <img src="mysql.svg" alt="MySQL" width="48" height="48" />
+<img src="mariadb.svg" alt="MariaDB" width="48" height="48" />
+</p>
+
+<h3 align="left">AI:</h3>
+<p align="left">
+<img src="huggingface.svg" alt="Hugging Face" width="48" height="48" />
+<img src="ollama.svg" alt="Ollama" width="48" height="48" />
+</p>
+
+<h3 align="left">Developer Tools:</h3>
+<p align="left">
 <img src="git.svg" alt="Git" width="48" height="48" />
+<img src="github.svg" alt="GitHub" width="48" height="48" />
+<img src="vscode.svg" alt="VS Code" width="48" height="48" />
+<img src="cursor.svg" alt="Cursor" width="48" height="48" />
+<img src="intellij.svg" alt="IntelliJ IDEA" width="48" height="48" />
+<img src="jira.svg" alt="Jira" width="48" height="48" />
+<img src="kaggle.svg" alt="Kaggle" width="48" height="48" />
+<img src="colab.svg" alt="Google Colab" width="48" height="48" />
+</p>
+
+<h3 align="left">Networking & Security:</h3>
+<p align="left">
+<img src="wireshark.svg" alt="Wireshark" width="48" height="48" />
+<img src="burpsuite.svg" alt="Burp Suite" width="48" height="48" />
 <img src="linux.svg" alt="Linux" width="48" height="48" />
 </p>
 
