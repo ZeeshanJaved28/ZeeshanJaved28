@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **zeeshanjaved28@hotmail.com**
 
-- 🌐 Portfolio **Coming Soon...**
+- 🌐 Portfolio **https://zeeshanjaved28.github.io/Portfolio/**
 
 - ⚡ Fun fact **I take technology courses on weekends to keep improving my software skills 💻**
 
